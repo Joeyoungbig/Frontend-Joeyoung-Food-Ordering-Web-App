@@ -1,0 +1,40 @@
+[
+  {
+    "label": "backend-health",
+    "status": 200
+  },
+  {
+    "label": "backend-featured",
+    "status": 200,
+    "count": 6,
+    "names": [
+      "Fresh Bread",
+      "Chin Chin",
+      "Meat Pie",
+      "Cupcake",
+      "Spring Rolls",
+      "Custom Cake"
+    ]
+  },
+  {
+    "label": "backend-products",
+    "status": 200,
+    "count": 17,
+    "names": [
+      "Fresh Bread",
+      "Burger Peanut",
+      "Chin Chin",
+      "Meat Pie",
+      "Fish Pie",
+      "Vegetable Pie",
+      "Cupcake",
+      "Spring Rolls",
+      "Samosa",
+      "Puff-Puff"
+    ]
+  },
+  {
+    "label": "vite-home",
+    "status": 200
+  }
+]
